@@ -1,0 +1,29 @@
+# Environment & secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Persistence files (each teammate starts fresh)
+users_data.json
+capa_store.json
+uploaded_records.json
+
+# PyCharm
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads folder contents (not the folder itself)
+uploads/*
+!uploads/.gitkeep
